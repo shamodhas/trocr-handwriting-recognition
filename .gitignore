@@ -1,0 +1,7 @@
+
+dataset/
+handwriting-recognition.zip
+kaggle.json
+sample_data/
+.config/
+trocr_checkpoints/
